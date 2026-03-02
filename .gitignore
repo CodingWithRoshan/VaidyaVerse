@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.gradio/
+*.mp3
+*.jpg
+*.jpeg
+venv/
+Pipfile
+Pipfile.lock
